@@ -438,7 +438,7 @@
           <Nodes>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="StringProperty">
-                <Value>D:\ProjectAeonABC</Value>
+                <Value>D:\ProjectAeon</Value>
               </Combinator>
             </Expression>
             <Expression xsi:type="Combinator">
@@ -461,7 +461,7 @@
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="io:StartProcess">
                 <io:FileName>..\.venv\Scripts\python.exe</io:FileName>
-                <io:Arguments>..\calibration\robocopy.py D:\ProjectAeonABC Z:\aeon\data\raw\%COMPUTERNAME%</io:Arguments>
+                <io:Arguments>..\calibration\robocopy.py D:\ProjectAeon Z:\aeon\data\raw\%COMPUTERNAME%</io:Arguments>
               </Combinator>
             </Expression>
             <Expression xsi:type="WorkflowOutput" />
