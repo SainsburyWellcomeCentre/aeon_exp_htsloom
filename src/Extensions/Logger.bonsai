@@ -538,7 +538,7 @@
               </Workflow>
             </Expression>
             <Expression xsi:type="IncludeWorkflow" Path="Extensions\LogGroupVideoFFmpeg.bonsai">
-              <OutputArguments>-nostats -loglevel warning -vf format=nv12 -c:v h264_nvenc</OutputArguments>
+              <OutputArguments>-nostats -loglevel warning -vf format=nv12 -c:v h264_nvenc -rc vbr -cq 19 -b:v 0 -maxrate 60M -bufsize 120M</OutputArguments>
             </Expression>
             <Expression xsi:type="SubscribeSubject">
               <Name>FrameEvents</Name>
@@ -602,7 +602,7 @@
               </Workflow>
             </Expression>
             <Expression xsi:type="IncludeWorkflow" Path="Extensions\LogGroupVideoFFmpeg.bonsai">
-              <OutputArguments>-nostats -loglevel warning -vf format=nv12 -c:v h264_nvenc</OutputArguments>
+              <OutputArguments>-nostats -loglevel warning -vf format=nv12 -c:v h264_nvenc -rc vbr -cq 19 -b:v 0 -maxrate 60M -bufsize 120M</OutputArguments>
             </Expression>
             <Expression xsi:type="SubscribeSubject">
               <Name>FrameEvents</Name>
@@ -666,7 +666,7 @@
               </Workflow>
             </Expression>
             <Expression xsi:type="IncludeWorkflow" Path="Extensions\LogGroupVideoFFmpeg.bonsai">
-              <OutputArguments>-nostats -loglevel warning -vf format=nv12 -c:v h264_nvenc</OutputArguments>
+              <OutputArguments>-nostats -loglevel warning -vf format=nv12 -c:v h264_nvenc -rc vbr -cq 19 -b:v 0 -maxrate 60M -bufsize 120M</OutputArguments>
             </Expression>
             <Expression xsi:type="SubscribeSubject">
               <Name>FrameEvents</Name>
@@ -730,7 +730,7 @@
               </Workflow>
             </Expression>
             <Expression xsi:type="IncludeWorkflow" Path="Extensions\LogGroupVideoFFmpeg.bonsai">
-              <OutputArguments>-nostats -loglevel warning -vf format=nv12 -c:v h264_nvenc</OutputArguments>
+              <OutputArguments>-nostats -loglevel warning -vf format=nv12 -c:v h264_nvenc -rc vbr -cq 19 -b:v 0 -maxrate 60M -bufsize 120M</OutputArguments>
             </Expression>
           </Nodes>
           <Edges>
